@@ -1,0 +1,1 @@
+node index.js upload-images ../rwrs-another-page-v2/build/images --prefix images/ --bucket images

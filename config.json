@@ -1,0 +1,41 @@
+{
+  "commands": {
+    "maps": {
+      "description": "上传 map_assets -> maps.json",
+      "directory": "map_assets",
+      "jsonFile": "maps.json"
+    },
+    "maps2": {
+      "description": "上传 map_assets_2 -> maps2.json",
+      "directory": "map_assets_2",
+      "jsonFile": "maps2.json"
+    },
+    "castling": {
+      "description": "上传 maps_castling_assets -> map_castling.json",
+      "directory": "maps_castling_assets",
+      "jsonFile": "map_castling.json"
+    },
+    "maps_castling": {
+      "description": "上传 maps_castling_assets -> map_castling.json",
+      "directory": "maps_castling_assets",
+      "jsonFile": "map_castling.json"
+    }
+  },
+  "mimeTypes": {
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".gif": "image/gif",
+    ".webp": "image/webp",
+    ".svg": "image/svg+xml",
+    ".txt": "text/plain",
+    ".html": "text/html",
+    ".css": "text/css",
+    ".js": "application/javascript",
+    ".json": "application/json",
+    ".pdf": "application/pdf",
+    ".zip": "application/zip"
+  },
+  "defaultBucketName": "",
+  "defaultR2Prefix": "rwr-maps/"
+}

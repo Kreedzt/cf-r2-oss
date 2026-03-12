@@ -1,0 +1,1 @@
+node index.js upload ../rwrs-another-page-v2/build --skip-dirs images --prefix robin-web-assets/ --bucket assets --force

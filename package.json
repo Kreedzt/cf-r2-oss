@@ -1,0 +1,34 @@
+{
+  "name": "cf-r2-oss",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "cf-r2-oss": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cloudflare",
+    "r2",
+    "upload",
+    "md5",
+    "batch"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "批量将上传目录下的所有文件重命名为 MD5 hash 并上传至 Cloudflare R2",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.943.0",
+    "@aws-sdk/node-http-handler": "^3.374.0",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "minimatch": "^10.1.1",
+    "progress": "^2.0.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
